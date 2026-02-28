@@ -1,6 +1,6 @@
 # What This Is
 
-This repo is a companion piece to my Substack piece on "How I Use AI."
+This repo is a companion piece to my Substack piece on "[How I Utilize AI Agents: An Illustrated Tour of My Setup + Please Don't Use OpenClaw](https://weightythoughts.com/p/how-i-utilize-ai-agents)."
 
 Files:
 
