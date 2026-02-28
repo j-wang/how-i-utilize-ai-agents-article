@@ -8,7 +8,7 @@ Files:
 - **Initial Draft**: The initial draft attempt by Claude Opus 4.6.
 - **Initial Draft v2 (JAMES EDIT)**: My edit of Initial Draft. NOT touched by AI/Claude at all, meaning purely my edits.
 - **Initial Draft v3**: AI's edits on my draft from v2. This is from questions to me and input on how to change/expand. It suggested that my web capture section was a bit too long and the conclusion now was dangling.
-- **Initial Draft v4 (JAMES EDIT)**: Purely my edit, going off of v3.
+- **Initial Draft v4 (JAMES EDIT)**: Purely my edit, going off of v3. Relatively minor.
 
 ## Thoughts
 
